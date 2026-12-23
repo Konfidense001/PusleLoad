@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">PulseGlass</string>
+    <string name="brand_title">PulseGlass</string>
+    <string name="badge_simulation">Visual Simulation</string>
+    <string name="badge_ready">Ready</string>
+    <string name="badge_activating">Activating</string>
+    <string name="badge_active">Active</string>
+
+    <string name="hero_title_idle">Stress Test Visualizer</string>
+    <string name="hero_subtitle_idle">Enter a website link to preview a smooth activation sequence.</string>
+
+    <string name="url_input_label">Website Link</string>
+    <string name="url_input_placeholder">example.com</string>
+    <string name="url_protocol_prefix">https://</string>
+    <string name="url_error_empty">Enter a website link to continue.</string>
+    <string name="url_error_invalid">Enter a valid domain like example.com or https://site.org</string>
+
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_start">Start Stress Test</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_stop">Stop &amp; Reset</string>
+    <string name="action_new_link">Test Another Link</string>
+
+    <string name="recent_label">Recent in session</string>
+
+    <string name="activating_title">Initiating Sequence</string>
+    <string name="activating_percent">%1$d%%</string>
+    <string name="stage_parse">Parsing website link</string>
+    <string name="stage_calibrate">Calibrating visual pulse</string>
+    <string name="stage_core">Charging liquid core</string>
+    <string name="stage_lock">Confirming activation</string>
+
+    <string name="activated_title">Stress Testing Activated</string>
+    <string name="activated_subtitle">Live visual simulation is running for your target link.</string>
+    <string name="activated_target_label">Target Website</string>
+    <string name="metric_elapsed_label">Elapsed</string>
+    <string name="metric_mode_label">Mode</string>
+    <string name="metric_mode_value">Safe Sim</string>
+    <string name="metric_state_label">State</string>
+    <string name="metric_state_value">Running</string>
+    <string name="waveform_title">Visual Pulse Wave</string>
+    <string name="waveform_live">Simulated</string>
+    <string name="simulation_note">Visual preview only. No network traffic is sent to this website.</string>
+
+    <string name="cd_brand_icon">PulseGlass logo</string>
+    <string name="cd_paste_link">Paste website link from clipboard</string>
+    <string name="cd_clear_link">Clear website link</string>
+    <string name="cd_start_test">Start stress test simulation</string>
+    <string name="cd_orb_visual">Animated liquid glass pulse orb</string>
+    <string name="cd_status_active">Stress testing activated checkmark</string>
+    <string name="cd_url_icon">Website link icon</string>
+    <string name="cd_stop_icon">Stop simulation</string>
+    <string name="cd_waveform">Animated simulated pulse waveform</string>
+    <string name="clipboard_empty">Clipboard does not contain a link</string>
+</resources>

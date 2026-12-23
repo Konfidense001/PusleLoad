@@ -1,0 +1,6 @@
+{
+  "name": "PulseGlass",
+  "description": "Lightweight 3D liquid glass website stress test activation visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
